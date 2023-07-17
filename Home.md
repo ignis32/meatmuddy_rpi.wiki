@@ -54,33 +54,33 @@ Song structure can be edited  in the web interface of meatmuddy.
 
 Technically, song structure is described as a json:
 
-`{
-  "name": "Blues 100 Cold Shock",
-  "tempo": "110",
-  "time_signature": "4/4",
-  "bar_limit": "2",
-  "intro": {
-    "groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Intro Fills/Intro Fill 4.mid"
-  },
-  "outro": {
-    "groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Outro Fills/Outro Fill 3.mid"
-  },
-  "song_parts": [
-    {
-      "name": "1",
-      "groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Grooves/Cold Hat.mid",
-      "fills": [
-        "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Ride Fills/Ride Fill 01.mid",
-        "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Ride Fills/Ride Fill 02.mid"
-      ]
-    },
-    {
-      "name": "2",
-      "groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Grooves/Cold Ride.mid",
-      "fills": [
-        "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Hat Fills/Hat Fill 01.mid",
-        "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Open Hat Fills/Open Hat Fill 01.mid"
-      ]
-    }
-  ]
-}`
+ `{`
+  `"name": "Blues 100 Cold Shock",`
+  `"tempo": "110",`
+  `"time_signature": "4/4",`
+  `"bar_limit": "2",`
+  `"intro": {`
+    `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Intro Fills/Intro Fill 4.mid"`
+  `},`
+  `"outro": {`
+    `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Outro Fills/Outro Fill 3.mid"`
+  `},`
+  `"song_parts": [`
+    `{`
+      `"name": "1",`
+      `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Grooves/Cold Hat.mid",`
+      `"fills": [`
+        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Ride Fills/Ride Fill 01.mid",`
+        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Ride Fills/Ride Fill 02.mid"`
+      `]`
+    `},`
+    `{`
+      `"name": "2",`
+      `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Grooves/Cold Ride.mid",`
+      `"fills": [`
+        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Hat Fills/Hat Fill 01.mid",`
+        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Open Hat Fills/Open Hat Fill 01.mid"`
+      `]`
+    `}`
+  `]`
+`} `
