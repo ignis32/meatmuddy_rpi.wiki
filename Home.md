@@ -51,36 +51,33 @@ Each song is a json, describing
 
 Song structure can be edited  in the web interface of meatmuddy.
 ![image](https://github.com/ignis32/meatmuddy_rpi/assets/12759924/4a5c04dd-fd5e-41bd-917a-2e7d0a25c4fe)
+ 
+## Controls
 
-Technically, song structure is described as a json:
+Currently, MeatMuddy has two sets of controls:
 
- `{`
-  `"name": "Blues 100 Cold Shock",`
-  `"tempo": "110",`
-  `"time_signature": "4/4",`
-  `"bar_limit": "2",`
-  `"intro": {`
-    `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Intro Fills/Intro Fill 4.mid"`
-  `},`
-  `"outro": {`
-    `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Outro Fills/Outro Fill 3.mid"`
-  `},`
-  `"song_parts": [`
-    `{`
-      `"name": "1",`
-      `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Grooves/Cold Hat.mid",`
-      `"fills": [`
-        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Ride Fills/Ride Fill 01.mid",`
-        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Ride Fills/Ride Fill 02.mid"`
-      `]`
-    `},`
-    `{`
-      `"name": "2",`
-      `"groove": "midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Grooves/Cold Ride.mid",`
-      `"fills": [`
-        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Hat Fills/Hat Fill 01.mid",`
-        `"midi_lib/groove_monkee/groove_monkee_free_midi_gm/Groove Monkee Free MIDI GM/Blues Classics/110 Cold Shock/Open Hat Fills/Open Hat Fill 01.mid"`
-      `]`
-    `}`
-  `]`
-`} `
+### CC Midi controls
+
+meatmuddy_config.py contains CC numbers for several buttons:
+
+command_cc = {
+    'prev': 104,
+    'next': 105,
+    'fill': 106,
+    'startstop': 107
+
+}
+
+These CC signals are sent by M-Wave chocolate, routed through MDX pedalboard and reach MeatMuddy.
+
+**Next** switches to the next song section,
+**Fill** inserts the fill to the end  of the currently playing groove, in a way that it would stop in the same moment when original groove was supposed to stop.  (For example, 4 beat fill would start after 12 beat of the  16 beat groove)
+**Start/Stop** If stopped, starts playing with intro, and switches to the first section after finishing the intro. 
+Stop would not stop immediatly, but would schedule playing outro, and stop after outro had finished.
+However, if stopping is scheduled, you can tap it second time to stop immediately.
+
+### Hardware controls
+
+Hardware controls are using Waveshare 1.3inch LCD Display HAT for Raspberry Pi.
+
+They are used to choose a song, and for launching song editor web interface.
